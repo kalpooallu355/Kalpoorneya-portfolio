@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalpoorneya Allu — Senior QA Automation Engineer</title>
+<meta name="description" content="Kalpoorneya Allu — Senior QA Automation Engineer specializing in Playwright, Selenium, and AI-assisted testing.">
+<style>
+  :root{
+    --bg: #ffffff;
+    --bg-alt: #f0f9ff;
+    --card: #ffffff;
+    --text: #0c4a6e;
+    --muted: #5b7c99;
+    --accent: #0284c7;
+    --accent2: #0ea5e9;
+    --accent3: #38bdf8;
+    --gradient: linear-gradient(120deg, #0284c7 0%, #0ea5e9 55%, #38bdf8 100%);
+    --border: rgba(2,132,199,0.15);
+    --card-shadow: 0 4px 24px rgba(2,132,199,0.08);
+  }
+  *{ box-sizing: border-box; margin:0; padding:0; }
+  html{ scroll-behavior: smooth; }
+  body{
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  a{ color: inherit; text-decoration: none; }
+  .container{ max-width: 1100px; margin: 0 auto; padding: 0 28px; }
+  section{ padding: 110px 0; position: relative; }
+
+  /* ===== NAV ===== */
+  header{
+    position: fixed; top:0; left:0; right:0; z-index: 100;
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  nav{
+    max-width: 1100px; margin: 0 auto; padding: 18px 28px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .logo{ font-weight: 800; font-size: 1.15rem; letter-spacing: 0.5px; }
+  .logo span{ background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .nav-links{ display: flex; gap: 34px; font-weight: 600; font-size: 0.95rem; }
+  .nav-links a{ color: var(--muted); transition: color .2s; }
+  .nav-links a:hover{ color: var(--text); }
+  .nav-cta{
+    background: var(--gradient); color: #ffffff; font-weight: 700;
+    padding: 10px 20px; border-radius: 30px; font-size: 0.88rem;
+    box-shadow: 0 6px 20px rgba(14,165,233,0.3);
+  }
+  .menu-toggle{ display:none; flex-direction: column; gap:5px; cursor:pointer; background:none; border:none; }
+  .menu-toggle span{ width: 24px; height: 2px; background: var(--text); display:block; }
+
+  /* ===== HERO ===== */
+  .hero{
+    min-height: 100vh; display: flex; align-items: center;
+    padding-top: 120px;
+    background:
+      radial-gradient(600px 400px at 85% 15%, rgba(14,165,233,0.18), transparent 60%),
+      radial-gradient(500px 400px at 10% 85%, rgba(56,189,248,0.15), transparent 60%);
+  }
+  .eyebrow{
+    display: inline-block; font-size: 0.8rem; font-weight: 700; letter-spacing: 1.5px;
+    text-transform: uppercase; color: var(--accent);
+    border: 1px solid rgba(2,132,199,0.3); padding: 6px 14px; border-radius: 30px;
+    margin-bottom: 22px; background: rgba(14,165,233,0.08);
+  }
+  .hero h1{
+    font-size: clamp(2.4rem, 6vw, 4.2rem); font-weight: 900; line-height: 1.05;
+    letter-spacing: -1px; margin-bottom: 18px;
+  }
+  .hero h1 .grad{ background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero .role{ font-size: clamp(1.1rem, 2.4vw, 1.5rem); font-weight: 700; color: var(--muted); margin-bottom: 22px; }
+  .hero p.lead{ max-width: 640px; color: var(--muted); font-size: 1.08rem; margin-bottom: 36px; }
+  .btn-row{ display: flex; flex-wrap: wrap; gap: 16px; }
+  .btn{
+    padding: 14px 28px; border-radius: 30px; font-weight: 700; font-size: 0.95rem;
+    display: inline-flex; align-items: center; gap: 8px; transition: transform .2s, box-shadow .2s;
+  }
+  .btn-primary{ background: var(--gradient); color: #ffffff; box-shadow: 0 8px 24px rgba(14,165,233,0.35); }
+  .btn-primary:hover{ transform: translateY(-3px); box-shadow: 0 12px 30px rgba(14,165,233,0.45); }
+  .btn-outline{ border: 1px solid var(--border); color: var(--text); }
+  .btn-outline:hover{ border-color: var(--accent2); background: rgba(14,165,233,0.08); }
+  .stats-row{ display: flex; gap: 48px; margin-top: 60px; flex-wrap: wrap; }
+  .stat b{ display:block; font-size: 2rem; font-weight: 900; background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .stat span{ color: var(--muted); font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+
+  /* ===== SECTION HEADERS ===== */
+  .section-tag{ font-size: 0.8rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+  .section-title{ font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 900; margin-bottom: 20px; letter-spacing: -0.5px; }
+  .section-sub{ color: var(--muted); max-width: 680px; margin-bottom: 56px; font-size: 1.02rem; }
+
+  /* ===== ABOUT ===== */
+  .about{ background: var(--bg-alt); }
+  .about-grid{ display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 60px; align-items: start; }
+  .about-text p{ color: var(--muted); margin-bottom: 18px; font-size: 1.05rem; }
+  .about-text strong{ color: var(--text); }
+  .pill-list{ display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .pill{ background: var(--card); border: 1px solid var(--border); padding: 8px 16px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+  .info-card{
+    background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 32px;
+    box-shadow: var(--card-shadow);
+  }
+  .info-card h3{ font-size: 1rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent3); margin-bottom: 20px; }
+  .info-row{ display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
+  .info-row:last-child{ border-bottom: none; }
+  .info-row span:first-child{ color: var(--muted); }
+  .info-row span:last-child{ font-weight: 700; text-align: right; }
+
+  /* ===== EXPERIENCE ===== */
+  .timeline{ position: relative; padding-left: 40px; border-left: 2px solid var(--border); }
+  .timeline-item{ position: relative; margin-bottom: 70px; }
+  .timeline-item:last-child{ margin-bottom: 0; }
+  .timeline-dot{
+    position: absolute; left: -50px; top: 4px; width: 18px; height: 18px; border-radius: 50%;
+    background: var(--gradient); box-shadow: 0 0 0 6px rgba(14,165,233,0.15);
+  }
+  .exp-meta{ color: var(--accent3); font-weight: 700; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+  .exp-title{ font-size: 1.5rem; font-weight: 800; margin-bottom: 4px; }
+  .exp-company{ color: var(--muted); font-weight: 600; margin-bottom: 22px; }
+  .exp-group{ margin-bottom: 20px; }
+  .exp-group h4{ font-size: 0.95rem; color: var(--accent2); font-weight: 700; margin-bottom: 10px; }
+  .exp-group ul{ list-style: none; }
+  .exp-group li{ position: relative; padding-left: 22px; color: var(--muted); margin-bottom: 10px; font-size: 0.98rem; }
+  .exp-group li::before{ content: "▸"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+  .exp-group li strong{ color: var(--text); }
+
+  /* ===== SKILLS ===== */
+  .skills{ background: var(--bg-alt); }
+  .skills-grid{ display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px; }
+  .skill-card{ background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 26px; box-shadow: var(--card-shadow); }
+  .skill-card h4{ font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent3); margin-bottom: 18px; }
+  .skill-item{ margin-bottom: 14px; }
+  .skill-item:last-child{ margin-bottom: 0; }
+  .skill-item-top{ display: flex; justify-content: space-between; font-size: 0.92rem; margin-bottom: 6px; }
+  .skill-item-top span:last-child{ color: var(--muted); font-size: 0.78rem; font-weight: 700; text-transform: uppercase; }
+  .bar{ height: 6px; border-radius: 4px; background: rgba(2,132,199,0.1); overflow: hidden; }
+  .bar-fill{ height: 100%; border-radius: 4px; background: var(--gradient); }
+
+  /* ===== EDUCATION ===== */
+  .edu-card{
+    background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 36px;
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;
+    box-shadow: var(--card-shadow);
+  }
+  .edu-card h3{ font-size: 1.3rem; font-weight: 800; margin-bottom: 6px; }
+  .edu-card p{ color: var(--muted); }
+  .edu-date{ color: var(--accent3); font-weight: 700; font-size: 0.9rem; text-align: right; }
+
+  /* ===== PROJECTS / HIGHLIGHTS ===== */
+  .highlights{ background: var(--bg-alt); }
+  .highlight-grid{ display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+  .highlight-card{
+    background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 30px;
+    position: relative; overflow: hidden; box-shadow: var(--card-shadow);
+  }
+  .highlight-card::before{
+    content: ""; position: absolute; top:0; left:0; width: 100%; height: 4px; background: var(--gradient);
+  }
+  .highlight-card h4{ font-size: 1.1rem; font-weight: 800; margin-bottom: 10px; }
+  .highlight-card p{ color: var(--muted); font-size: 0.95rem; }
+  .placeholder-card{
+    background: transparent; border: 2px dashed var(--border); border-radius: 20px; padding: 30px;
+    display: flex; flex-direction: column; align-items: flex-start; justify-content: center; min-height: 160px;
+  }
+  .placeholder-card h4{ color: var(--muted); font-weight: 700; margin-bottom: 8px; }
+  .placeholder-card p{ color: var(--muted); font-size: 0.88rem; opacity: 0.8; }
+
+  /* ===== ROLE & RESPONSIBILITIES ===== */
+  .role{ background: var(--bg-alt); }
+  .role-grid{ display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+  .role-card{
+    background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 28px;
+    box-shadow: var(--card-shadow); display: flex; gap: 18px; align-items: flex-start;
+  }
+  .role-num{
+    flex-shrink: 0; width: 42px; height: 42px; border-radius: 12px; background: var(--gradient);
+    color: #ffffff; display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 1.05rem;
+  }
+  .role-card p{ color: var(--muted); font-size: 0.98rem; }
+  .role-card p strong{ color: var(--text); }
+
+  /* ===== CONTACT ===== */
+  .contact{ text-align: center; }
+  .contact-card{
+    background: var(--gradient); border-radius: 28px; padding: 70px 40px; color: #ffffff;
+    position: relative; overflow: hidden; box-shadow: 0 16px 40px rgba(2,132,199,0.25);
+  }
+  .contact-card h2{ font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 900; margin-bottom: 16px; }
+  .contact-card p{ max-width: 520px; margin: 0 auto 34px; font-weight: 600; opacity: 0.9; }
+  .contact-buttons{ display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; }
+  .contact-buttons a{
+    background: #ffffff; color: var(--accent); padding: 14px 30px; border-radius: 30px; font-weight: 700;
+    display: inline-flex; align-items: center; gap: 8px; transition: transform .2s;
+  }
+  .contact-buttons a:hover{ transform: translateY(-3px); }
+
+  footer{ padding: 40px 0; text-align: center; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); }
+
+  @media (max-width: 860px){
+    .about-grid{ grid-template-columns: 1fr; }
+    .nav-links{ display: none; }
+    .menu-toggle{ display: flex; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Kalpoorneya <span>Allu</span></div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#role">Role</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#highlights">Highlights</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="nav-cta" href="Kalpoorneya_Allu_Resume.pdf" download>Resume ↓</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow">Open to new opportunities</span>
+    <h1>Kalpoorneya Allu<br><span class="grad">Senior QA Automation Engineer</span></h1>
+    <p class="role">8 years @ Amazon · Selenium Expert · Growing in Playwright & AI-Assisted Testing</p>
+    <p class="lead">
+      I bring 8 years of QA automation experience at Amazon, built on a strong foundation in
+      <strong>Selenium (Java)</strong>. Over the past year I've been hands-on with
+      <strong>Playwright</strong>, architecting a new framework from the ground up — and I'm
+      actively continuing to learn and implement it deeper, alongside AI-assisted testing tools,
+      to drive "flake-free" stability at scale.
+    </p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="#contact">Get in Touch</a>
+      <a class="btn btn-outline" href="https://www.linkedin.com/in/kalpoorneya-allu-sudarsan-01b1a1123/" target="_blank" rel="noopener">View LinkedIn ↗</a>
+      <a class="btn btn-outline" href="Kalpoorneya_Allu_Resume.pdf" download>Download Resume</a>
+    </div>
+    <div class="stats-row">
+      <div class="stat"><b>8</b><span>Years Experience</span></div>
+      <div class="stat"><b>5</b><span>Years Leading Automation</span></div>
+      <div class="stat"><b>200+</b><span>Manual Hours Saved / Yr</span></div>
+      <div class="stat"><b>50%</b><span>Higher Fix Ratio Driven</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-tag">About</div>
+    <h2 class="section-title">Who I Am</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          I'm a <strong>Senior QA Automation Engineer</strong> with 8 years of experience at
+          <strong>Amazon</strong>, including 5 years leading automation initiatives across
+          high-visibility, high-traffic product areas.
+        </p>
+        <p>
+          My core strength is <strong>Selenium (Java)</strong>, built over several years architecting
+          scalable automation frameworks with a track record of reducing annual manual testing overhead
+          by <strong>200+ hours</strong> through CI/CD integration and Page Object Model (POM) design.
+        </p>
+        <p>
+          Over the past year, I've been expanding into <strong>Playwright (TypeScript/JavaScript)</strong>,
+          where I architected a new POM framework from scratch. I'm still early in that journey and
+          genuinely enjoy it — I'm actively learning and looking for opportunities to keep implementing
+          and deepening my Playwright skills.
+        </p>
+        <p>
+          I'm also focused on pioneering <strong>AI-assisted testing</strong> — using tools like
+          GitHub Copilot and Playwright MCP — to drive "flake-free" stability in production-critical,
+          high-frequency deployment environments.
+        </p>
+        <div class="pill-list">
+          <span class="pill">Test Automation Architecture</span>
+          <span class="pill">CI/CD Integration</span>
+          <span class="pill">API + UI Validation</span>
+          <span class="pill">AI-Assisted QA</span>
+          <span class="pill">Cross-Browser Testing</span>
+          <span class="pill">Open to Learning New Tools</span>
+        </div>
+      </div>
+      <div class="info-card">
+        <h3>Quick Facts</h3>
+        <div class="info-row"><span>Location</span><span>Chennai, India</span></div>
+        <div class="info-row"><span>Current Focus</span><span>AI-Assisted Testing</span></div>
+        <div class="info-row"><span>Core Tool</span><span>Selenium (Java)</span></div>
+        <div class="info-row"><span>Growing In</span><span>Playwright (1 yr, hands-on)</span></div>
+        <div class="info-row"><span>Languages</span><span>TypeScript, Java, JS</span></div>
+        <div class="info-row"><span>Education</span><span>B.E. Electronics & Comm.</span></div>
+        <div class="info-row"><span>Email</span><span>kalpooallu1@gmail.com</span></div>
+        <div class="info-row"><span>Phone</span><span>+91 73390 89797</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="role" id="role">
+  <div class="container">
+    <div class="section-tag">Role</div>
+    <h2 class="section-title">Roles & Responsibilities</h2>
+    <p class="section-sub">What I own day-to-day as a QA Engineer, from requirements through release.</p>
+
+    <div class="role-grid">
+      <div class="role-card">
+        <div class="role-num">1</div>
+        <p><strong>Requirements Gathering</strong> — Gathering requirements from the Product Owner to fully understand feature scope and expected behavior before test planning begins.</p>
+      </div>
+      <div class="role-card">
+        <div class="role-num">2</div>
+        <p><strong>Test Planning</strong> — Providing test plans with high-level scenarios, defining test cases with expected results, in-scope items, platforms covered, and acceptance criteria.</p>
+      </div>
+      <div class="role-card">
+        <div class="role-num">3</div>
+        <p><strong>Stand-Ups</strong> — Participating in daily stand-up calls with the Dev and Product Owner team to align on progress, blockers, and priorities.</p>
+      </div>
+      <div class="role-card">
+        <div class="role-num">4</div>
+        <p><strong>Defect Management</strong> — Logging issues and tracking the full bug lifecycle from discovery through resolution and verification.</p>
+      </div>
+      <div class="role-card">
+        <div class="role-num">5</div>
+        <p><strong>Status Reporting</strong> — Sending out daily status reports, plus a closure report once a feature's testing is completed.</p>
+      </div>
+      <div class="role-card">
+        <div class="role-num">6</div>
+        <p><strong>Agile Practice</strong> — Working within Agile methodology, participating in scrum planning and retrospectives.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="container">
+    <div class="section-tag">Experience</div>
+    <h2 class="section-title">Where I've Worked</h2>
+    <p class="section-sub">Eight years at Amazon spanning Prime pricing automation, global launches, and large-scale quality governance.</p>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="exp-meta">Oct 2021 — Jan 2026 · Chennai, India</div>
+        <div class="exp-title">Senior Quality Assurance Associate</div>
+        <div class="exp-company">Amazon · Prime – Price Change</div>
+
+        <div class="exp-group">
+          <h4>Automation Frameworks</h4>
+          <ul>
+            <li>In the most recent year, architected a <strong>Playwright (TS) POM framework</strong> — my first hands-on Playwright initiative — replacing legacy Selenium scripts to reduce flakiness by 10% and improve suite stability.</li>
+            <li>Engineered <strong>dual-layer validation</strong> by integrating API automation with UI suites for end-to-end backend consistency.</li>
+            <li>Implemented <strong>cross-browser testing</strong> (Chromium, Firefox, WebKit), ensuring 100% UI parity for Prime workflows.</li>
+          </ul>
+        </div>
+
+        <div class="exp-group">
+          <h4>Efficiency & CI/CD</h4>
+          <ul>
+            <li>Accelerated release velocity via <strong>parallel execution</strong> and <strong>Jenkins CI/CD integration</strong>, providing real-time deployment feedback.</li>
+            <li>Expanded automation coverage, <strong>saving 200+ manual hours annually</strong> by automating high-risk regression scenarios.</li>
+          </ul>
+        </div>
+
+        <div class="exp-group">
+          <h4>AI & Innovation</h4>
+          <ul>
+            <li>Leveraged <strong>GitHub Copilot</strong> for rapid script generation, increasing code productivity and TypeScript quality.</li>
+            <li>Deployed <strong>Playwright MCP</strong> for intelligent debugging and automated root-cause analysis of test failures.</li>
+            <li>Led the migration from manual-heavy processes to automation-led verification in production-critical environments.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="exp-meta">Mar 2017 — Sep 2021 · Chennai, India</div>
+        <div class="exp-title">Quality Assurance Associate</div>
+        <div class="exp-company">Amazon</div>
+
+        <div class="exp-group">
+          <h4>High-Scale Operations & Global Launches</h4>
+          <ul>
+            <li>Commanded QA for high-visibility events (<strong>Prime Day, Black Friday</strong>), ensuring 100% platform stability during peak global traffic.</li>
+            <li>Pioneered <strong>Geo-Expansion QA</strong>, engineering onboarding processes for new country launches to drive global brand growth.</li>
+            <li>Spearheaded E2E validation for Prime promotional campaigns across <strong>Web, iOS, Android, and Amazon devices</strong> (Echo, Fire, Kindle).</li>
+          </ul>
+        </div>
+
+        <div class="exp-group">
+          <h4>Quality Governance & Impact</h4>
+          <ul>
+            <li>Revolutionized defect management by implementing <strong>impact-based categorization</strong>, increasing fix ratios by 50%.</li>
+            <li>Directed <strong>UAT, Regression, and Integration testing</strong> for retention workflows, directly reducing churn and enhancing Prime revenue.</li>
+            <li><strong>Awarded</strong> for exceptional productivity in defect discovery and raising quality standards across customer-facing release cycles.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="container">
+    <div class="section-tag">Skills</div>
+    <h2 class="section-title">What I Work With</h2>
+    <p class="section-sub">Core proficiencies across automation tools, frameworks, and AI-assisted development.</p>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h4>Testing Tools</h4>
+        <div class="skill-item"><div class="skill-item-top"><span>Selenium WebDriver</span><span>Professional</span></div><div class="bar"><div class="bar-fill" style="width:90%"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>Playwright</span><span>1 Yr · Growing</span></div><div class="bar"><div class="bar-fill" style="width:50%"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>Postman</span><span>Professional</span></div><div class="bar"><div class="bar-fill" style="width:85%"></div></div></div>
+      </div>
+
+      <div class="skill-card">
+        <h4>Frameworks</h4>
+        <div class="skill-item"><div class="skill-item-top"><span>TestNG</span><span>Professional</span></div><div class="bar"><div class="bar-fill" style="width:88%"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>Playwright Test</span><span>1 Yr · Growing</span></div><div class="bar"><div class="bar-fill" style="width:50%"></div></div></div>
+      </div>
+
+      <div class="skill-card">
+        <h4>Languages</h4>
+        <div class="skill-item"><div class="skill-item-top"><span>TypeScript</span><span>Limited</span></div><div class="bar"><div class="bar-fill" style="width:55%"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>JavaScript</span><span>Limited</span></div><div class="bar"><div class="bar-fill" style="width:55%"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>Java</span><span>Limited</span></div><div class="bar"><div class="bar-fill" style="width:55%"></div></div></div>
+      </div>
+
+      <div class="skill-card">
+        <h4>CI/CD Tools</h4>
+        <div class="skill-item"><div class="skill-item-top"><span>Jenkins</span><span>Limited</span></div><div class="bar"><div class="bar-fill" style="width:50%"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>GitHub Actions</span><span>Limited</span></div><div class="bar"><div class="bar-fill" style="width:50%"></div></div></div>
+      </div>
+
+      <div class="skill-card">
+        <h4>Testing Methodologies</h4>
+        <div class="skill-item"><div class="skill-item-top"><span>Functional</span><span>Professional</span></div><div class="bar"><div class="bar-fill" style="width:90%"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>Regression</span><span>Professional</span></div><div class="bar"><div class="bar-fill" style="width:90%"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>API Testing</span><span>Limited</span></div><div class="bar"><div class="bar-fill" style="width:55%"></div></div></div>
+      </div>
+
+      <div class="skill-card">
+        <h4>AI-Assisted Development</h4>
+        <div class="skill-item"><div class="skill-item-top"><span>Playwright MCP</span><span>Professional</span></div><div class="bar"><div class="bar-fill" style="width:90%"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>GitHub Copilot</span><span>Professional</span></div><div class="bar"><div class="bar-fill" style="width:90%"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="container">
+    <div class="section-tag">Education</div>
+    <h2 class="section-title">Academic Background</h2>
+    <div class="edu-card">
+      <div>
+        <h3>Bachelor of Engineering — Electronics & Communications</h3>
+        <p>KLN College of Engineering, Anna University · Madurai, India</p>
+      </div>
+      <div class="edu-date">07/2011 — 05/2015</div>
+    </div>
+  </div>
+</section>
+
+<section class="highlights" id="highlights">
+  <div class="container">
+    <div class="section-tag">Highlights</div>
+    <h2 class="section-title">Recognition & Impact</h2>
+    <p class="section-sub">A few things I'm proud of — plus room to add projects, case studies, or testimonials as they come along.</p>
+
+    <div class="highlight-grid">
+      <div class="highlight-card">
+        <h4>🏆 Productivity Award</h4>
+        <p>Awarded for exceptional productivity in defect discovery, raising quality standards across customer-facing release cycles.</p>
+      </div>
+      <div class="highlight-card">
+        <h4>🚀 Global Launch QA</h4>
+        <p>Pioneered Geo-Expansion QA, engineering onboarding processes that supported new country launches and global brand growth.</p>
+      </div>
+      <div class="highlight-card">
+        <h4>⚙️ Framework Migration</h4>
+        <p>Led the migration from legacy Selenium scripts to a modern Playwright (TS) POM framework, cutting flakiness by 10%.</p>
+      </div>
+      <div class="placeholder-card">
+        <h4>+ Add a project or case study</h4>
+        <p>This space is ready for a deeper write-up — a framework you built, a migration you led, or metrics from a specific initiative.</p>
+      </div>
+      <div class="placeholder-card">
+        <h4>+ Add a testimonial</h4>
+        <p>Drop in a quote from a manager, peer, or stakeholder about working with you.</p>
+      </div>
+      <div class="placeholder-card">
+        <h4>+ Add a certification</h4>
+        <p>Space for any certifications you complete going forward.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-card">
+      <h2>Let's Connect</h2>
+      <p>Open to conversations about senior QA automation, test architecture, and AI-assisted testing roles.</p>
+      <div class="contact-buttons">
+        <a href="mailto:kalpooallu1@gmail.com">✉ kalpooallu1@gmail.com</a>
+        <a href="tel:+917339089797">☎ +91 73390 89797</a>
+        <a href="https://www.linkedin.com/in/kalpoorneya-allu-sudarsan-01b1a1123/" target="_blank" rel="noopener">in LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    © 2026 Kalpoorneya Allu. Built with care.
+  </div>
+</footer>
+
+</body>
+</html>
